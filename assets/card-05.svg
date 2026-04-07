@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" role="img" aria-labelledby="title desc">
+  <title id="title">Planet Ring</title>
+  <desc id="desc">A blue planet with a ring.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#e2d3ff"/>
+      <stop offset="100%" stop-color="#b89eff"/>
+    </linearGradient>
+  </defs>
+  <rect width="200" height="200" rx="28" fill="url(#bg)"/>
+  <circle cx="100" cy="100" r="36" fill="#3f56cf"/>
+  <ellipse cx="100" cy="106" rx="68" ry="18" fill="none" stroke="#fff4c2" stroke-width="9"/>
+</svg>

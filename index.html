@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Memory Card Flip</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;700;800&family=Space+Grotesk:wght@500;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="bg-shape bg-shape-1"></div>
+  <div class="bg-shape bg-shape-2"></div>
+
+  <main class="container">
+    <header class="topbar">
+      <div class="title-wrap">
+        <p class="eyebrow">Mini Game</p>
+        <h1>Memory Card Flip</h1>
+      </div>
+
+      <div class="controls">
+        <button id="restartBtn" class="btn">Choi lai</button>
+      </div>
+    </header>
+
+    <section class="stats" aria-label="Thong tin tran dau">
+      <article class="stat-card">
+        <span class="label">Nuoc di</span>
+        <strong id="moves">0</strong>
+      </article>
+      <article class="stat-card">
+        <span class="label">Cap da ghep</span>
+        <strong id="matched">0 / 8</strong>
+      </article>
+      <article class="stat-card">
+        <span class="label">Thoi gian</span>
+        <strong id="time">00:00</strong>
+      </article>
+      <article class="stat-card">
+        <span class="label">Diem</span>
+        <strong id="score">1000</strong>
+      </article>
+    </section>
+
+    <section>
+      <div id="gameBoard" class="board" aria-label="Ban choi memory card"></div>
+    </section>
+  </main>
+
+  <dialog id="winDialog" class="dialog">
+    <h2>Ban thang roi!</h2>
+    <p id="winText"></p>
+    <button id="playAgainBtn" class="btn">Choi vong moi</button>
+  </dialog>
+
+  <script src="script.js"></script>
+</body>
+</html>

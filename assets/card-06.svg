@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" role="img" aria-labelledby="title desc">
+  <title id="title">Mountain Peak</title>
+  <desc id="desc">A mountain landscape icon.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#d2f1ff"/>
+      <stop offset="100%" stop-color="#8bd6ff"/>
+    </linearGradient>
+  </defs>
+  <rect width="200" height="200" rx="28" fill="url(#bg)"/>
+  <circle cx="152" cy="52" r="16" fill="#fff3ba"/>
+  <path d="M26 148l43-58 28 38 19-26 58 46z" fill="#3e6d86"/>
+  <path d="M52 148l28-36 19 26 16-22 42 32z" fill="#5a91ab"/>
+  <path d="M67 93l8-11 8 11z" fill="#f4fbff"/>
+</svg>

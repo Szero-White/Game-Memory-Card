@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" role="img" aria-labelledby="title desc">
+  <title id="title">Rocket Icon</title>
+  <desc id="desc">A cartoon rocket shape icon.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#ffd7dc"/>
+      <stop offset="100%" stop-color="#ff9fab"/>
+    </linearGradient>
+  </defs>
+  <rect width="200" height="200" rx="28" fill="url(#bg)"/>
+  <path d="M106 44c27 9 39 37 34 66l-26 26c-29 6-57-7-66-34z" fill="#f8fafc"/>
+  <circle cx="112" cy="90" r="12" fill="#6ba9ff"/>
+  <path d="M73 128l-17 22 31-4z" fill="#fb7185"/>
+  <path d="M126 75l21-9 8 21z" fill="#fb7185"/>
+  <path d="M70 146l-18 10 9-19z" fill="#f97316"/>
+</svg>
